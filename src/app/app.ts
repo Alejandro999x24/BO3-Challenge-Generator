@@ -1,12 +1,10 @@
-import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { Component } from '@angular/core';
+import { ChallengeWheelComponent } from './components/challenge-wheel/challenge-wheel';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
-  templateUrl: './app.html',
-  styleUrl: './app.css'
+  standalone: true,
+  imports: [ChallengeWheelComponent],
+  template: `<app-challenge-wheel />`
 })
-export class App {
-  protected readonly title = signal('bo3_challengue_generator');
-}
+export class App {}

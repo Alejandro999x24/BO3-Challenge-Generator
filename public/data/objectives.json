@@ -1,0 +1,122 @@
+[
+  {
+    "id": "high_round_20",
+    "label": "Llegar a ronda 20",
+    "requiresPackAPunch": false,
+    "requiresPerks": false,
+    "requiresShield": false,
+    "requiresEasterEgg": false
+  },
+  {
+    "id": "high_round_30",
+    "label": "Llegar a ronda 30",
+    "requiresPackAPunch": false,
+    "requiresPerks": false,
+    "requiresShield": false,
+    "requiresEasterEgg": false
+  },
+  {
+    "id": "high_round_40",
+    "label": "Llegar a ronda 40",
+    "requiresPackAPunch": false,
+    "requiresPerks": false,
+    "requiresShield": false,
+    "requiresEasterEgg": false
+  },
+  {
+    "id": "high_round_50",
+    "label": "Llegar a ronda 50",
+    "requiresPackAPunch": false,
+    "requiresPerks": false,
+    "requiresShield": false,
+    "requiresEasterEgg": false
+  },
+  {
+    "id": "high_round_100",
+    "label": "Llegar a ronda 100",
+    "requiresPackAPunch": false,
+    "requiresPerks": false,
+    "requiresShield": false,
+    "requiresEasterEgg": false
+  },
+  {
+    "id": "all_perks",
+    "label": "Conseguir todas las perks",
+    "requiresPackAPunch": false,
+    "requiresPerks": true,
+    "requiresShield": false,
+    "requiresEasterEgg": false
+  },
+  {
+    "id": "easter_egg",
+    "label": "Completar Easter Egg principal",
+    "requiresPackAPunch": true,
+    "requiresPerks": true,
+    "requiresShield": false,
+    "requiresEasterEgg": true
+  },
+  {
+    "id": "build_shield",
+    "label": "Construir el escudo",
+    "requiresPackAPunch": false,
+    "requiresPerks": false,
+    "requiresShield": true,
+    "requiresEasterEgg": false
+  },
+  {
+    "id": "get_staff",
+    "label": "Conseguir un bastón elemental",
+    "requiresPackAPunch": false,
+    "requiresPerks": false,
+    "requiresShield": false,
+    "requiresEasterEgg": false
+  },
+  {
+    "id": "upgrade_staff",
+    "label": "Mejorar un bastón elemental",
+    "requiresPackAPunch": false,
+    "requiresPerks": false,
+    "requiresShield": false,
+    "requiresEasterEgg": false
+  },
+  {
+    "id": "get_all_staffs",
+    "label": "Conseguir los 4 bastones",
+    "requiresPackAPunch": false,
+    "requiresPerks": false,
+    "requiresShield": false,
+    "requiresEasterEgg": false
+  },
+  {
+    "id": "upgrade_all_staffs",
+    "label": "Mejorar los 4 bastones",
+    "requiresPackAPunch": false,
+    "requiresPerks": false,
+    "requiresShield": false,
+    "requiresEasterEgg": false
+  },
+  {
+    "id": "completar_rituales",
+    "label": "Completar los 4 rituales",
+    "requiresPackAPunch": false,
+    "requiresPerks": false,
+    "requiresShield": false,
+    "requiresEasterEgg": false
+  },
+  {
+    "id": "sin_bajas",
+    "label": "Llegar a ronda 20 sin caer ninguna vez",
+    "requiresPackAPunch": false,
+    "requiresPerks": false,
+    "requiresShield": false,
+    "requiresEasterEgg": false
+  },
+  {
+    "id": "upgrade_wonder_weapon",
+    "label": "Upgradear la Wonder Weapon",
+    "requiresPackAPunch": false,
+    "requiresPerks": false,
+    "requiresShield": false,
+    "requiresEasterEgg": false
+  }
+]

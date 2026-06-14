@@ -1,0 +1,108 @@
+[
+  {
+    "id": "sin_pack_a_punch",
+    "label": "Sin Pack-a-Punch",
+    "requiresPackAPunch": false,
+    "requiresPerks": false,
+    "incompatibleWith": ["easter_egg", "upgrade_wonder_weapon", "upgrade_staff", "upgrade_all_staffs"]
+  },
+  {
+    "id": "sin_perks",
+    "label": "Sin perks",
+    "requiresPackAPunch": false,
+    "requiresPerks": false,
+    "incompatibleWith": ["all_perks", "easter_egg"]
+  },
+  {
+    "id": "sin_juggernog",
+    "label": "Sin Juggernog",
+    "requiresPackAPunch": false,
+    "requiresPerks": true,
+    "incompatibleWith": []
+  },
+  {
+    "id": "sin_quick_revive",
+    "label": "Sin Quick Revive",
+    "requiresPackAPunch": false,
+    "requiresPerks": true,
+    "incompatibleWith": []
+  },
+  {
+    "id": "sin_speed_cola",
+    "label": "Sin Speed Cola",
+    "requiresPackAPunch": false,
+    "requiresPerks": true,
+    "incompatibleWith": []
+  },
+  {
+    "id": "sin_double_tap",
+    "label": "Sin Double Tap",
+    "requiresPackAPunch": false,
+    "requiresPerks": true,
+    "incompatibleWith": []
+  },
+  {
+    "id": "solo_armas_pared",
+    "label": "Solo armas de pared",
+    "requiresPackAPunch": false,
+    "requiresPerks": false,
+    "incompatibleWith": ["get_staff", "upgrade_staff", "get_all_staffs", "upgrade_all_staffs", "upgrade_wonder_weapon"]
+  },
+  {
+    "id": "sin_goblegums",
+    "label": "Sin GobbleGums",
+    "requiresPackAPunch": false,
+    "requiresPerks": false,
+    "incompatibleWith": []
+  },
+  {
+    "id": "solo_goblegums_comunes",
+    "label": "Solo GobbleGums comunes",
+    "requiresPackAPunch": false,
+    "requiresPerks": false,
+    "incompatibleWith": []
+  },
+  {
+    "id": "solo_arma_inicial",
+    "label": "Arma inicial únicamente",
+    "requiresPackAPunch": false,
+    "requiresPerks": false,
+    "incompatibleWith": ["easter_egg", "get_staff", "upgrade_staff", "get_all_staffs", "upgrade_all_staffs", "upgrade_wonder_weapon", "high_round_50", "high_round_100"]
+  },
+  {
+    "id": "sin_comprar_puertas",
+    "label": "Sin comprar puertas",
+    "requiresPackAPunch": false,
+    "requiresPerks": false,
+    "incompatibleWith": ["easter_egg", "all_perks", "get_staff", "upgrade_staff", "get_all_staffs", "upgrade_all_staffs", "upgrade_wonder_weapon", "completar_rituales"]
+  },
+  {
+    "id": "solo_cuchillo_r10",
+    "label": "Solo cuchillo hasta ronda 10",
+    "requiresPackAPunch": false,
+    "requiresPerks": false,
+    "incompatibleWith": []
+  },
+  {
+    "id": "sin_recoger_powerups",
+    "label": "Sin recoger power-ups",
+    "requiresPackAPunch": false,
+    "requiresPerks": false,
+    "incompatibleWith": []
+  },
+  {
+    "id": "sin_usar_trampas",
+    "label": "Sin usar trampas",
+    "requiresPackAPunch": false,
+    "requiresPerks": false,
+    "incompatibleWith": []
+  },
+  {
+    "id": "sin_revivir",
+    "label": "Sin revivir compañeros",
+    "requiresPackAPunch": false,
+    "requiresPerks": false,
+    "incompatibleWith": []
+  }
+  
+]

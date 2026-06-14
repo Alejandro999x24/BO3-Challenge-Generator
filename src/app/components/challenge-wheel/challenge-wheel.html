@@ -1,0 +1,50 @@
+<div class="wheel-container">
+  <div class="header">
+    <h1>BO3 CHALLENGE WHEEL</h1>
+    <p class="subtitle">BLACK OPS 3 ZOMBIES</p>
+  </div>
+
+  <div class="slots">
+    <div class="slot" [class.landed]="!spinning && challenge">
+      <span class="slot-label">MAPA</span>
+      <span class="slot-value">{{ slotMap }}</span>
+    </div>
+    <div class="slot" [class.landed]="!spinning && challenge">
+      <span class="slot-label">OBJETIVO</span>
+      <span class="slot-value">{{ slotObjective }}</span>
+    </div>
+    <div class="slot" [class.landed]="!spinning && challenge">
+      <span class="slot-label">RESTRICCIÓN</span>
+      <span class="slot-value">{{ slotRestriction }}</span>
+    </div>
+  </div>
+
+  <button class="spin-btn" (click)="spin()" [disabled]="spinning">
+    {{ spinning ? 'GIRANDO...' : 'GIRAR' }}
+  </button>
+
+  @if (challenge) {
+    <div class="result-box">
+      <p class="result-title">✦ RETO GENERADO ✦</p>
+      <div class="result-rows">
+        <div class="result-row">
+          <span class="rkey">Mapa</span>
+          <span class="rval">{{ challenge.map.name }}</span>
+        </div>
+        <div class="result-row">
+          <span class="rkey">Objetivo</span>
+          <span class="rval">{{ challenge.objective.label }}</span>
+        </div>
+        <div class="result-row">
+          <span class="rkey">Restricción</span>
+          <span class="rval">{{ challenge.restriction.label }}</span>
+        </div>
+        <div class="result-row">
+          <span class="rkey">Código</span>
+          <span class="rval code">{{ challenge.code }}</span>
+        </div>
+      </div>
+      <button class="copy-btn" (click)="copyChallenge()">Copiar reto</button>
+    </div>
+  }
+</div>

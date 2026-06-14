@@ -1,0 +1,156 @@
+[
+  {
+    "id": "nacht_der_untoten",
+    "name": "Nacht Der Untoten",
+    "hasPackAPunch": false,
+    "hasPerks": false,
+    "hasShield": false,
+    "hasEasterEgg": false,
+    "hasMysteryBox": true,
+    "objectiveIds": ["high_round_20", "high_round_30", "high_round_40", "high_round_50"],
+    "restrictionIds": ["solo_arma_inicial", "sin_comprar_puertas", "solo_cuchillo_r10", "sin_goblegums", "sin_recoger_powerups"]
+  },
+  {
+    "id": "verruckt",
+    "name": "Verrückt",
+    "hasPackAPunch": true,
+    "hasPerks": true,
+    "hasShield": false,
+    "hasEasterEgg": false,
+    "hasMysteryBox": false,
+    "objectiveIds": ["high_round_20", "high_round_30", "high_round_40", "high_round_50", "all_perks"],
+    "restrictionIds": ["sin_perks", "sin_juggernog", "sin_quick_revive", "sin_speed_cola", "sin_double_tap", "solo_armas_pared", "sin_goblegums", "solo_goblegums_comunes", "solo_arma_inicial", "sin_comprar_puertas", "solo_cuchillo_r10", "sin_recoger_powerups", "sin_usar_trampas", "sin_pack_a_punch"]
+  },
+  {
+    "id": "shi_no_numa",
+    "name": "Shi No Numa",
+    "hasPackAPunch": true,
+    "hasPerks": true,
+    "hasShield": false,
+    "hasEasterEgg": false,
+    "hasMysteryBox": true,
+    "objectiveIds": ["high_round_20", "high_round_30", "high_round_40", "high_round_50", "all_perks"],
+    "restrictionIds": ["sin_perks", "sin_juggernog", "sin_quick_revive", "sin_speed_cola", "sin_double_tap", "solo_armas_pared", "sin_goblegums", "solo_goblegums_comunes", "solo_arma_inicial", "sin_comprar_puertas", "solo_cuchillo_r10", "sin_recoger_powerups", "sin_usar_trampas", "sin_pack_a_punch"]
+  },
+  {
+    "id": "kino_der_toten",
+    "name": "Kino Der Toten",
+    "hasPackAPunch": true,
+    "hasPerks": true,
+    "hasShield": false,
+    "hasEasterEgg": false,
+    "hasMysteryBox": true,
+    "objectiveIds": ["high_round_20", "high_round_30", "high_round_40", "high_round_50", "high_round_100", "all_perks", "sin_bajas"],
+    "restrictionIds": ["sin_perks", "sin_juggernog", "sin_quick_revive", "sin_speed_cola", "sin_double_tap", "solo_armas_pared", "sin_goblegums", "solo_goblegums_comunes", "solo_arma_inicial", "sin_comprar_puertas", "solo_cuchillo_r10", "sin_recoger_powerups", "sin_usar_trampas", "sin_pack_a_punch", "sin_revivir"]
+  },
+  {
+    "id": "ascension",
+    "name": "Ascension",
+    "hasPackAPunch": true,
+    "hasPerks": true,
+    "hasShield": false,
+    "hasEasterEgg": true,
+    "hasMysteryBox": true,
+    "objectiveIds": ["high_round_20", "high_round_30", "high_round_40", "high_round_50", "high_round_100", "all_perks", "easter_egg", "sin_bajas"],
+    "restrictionIds": ["sin_perks", "sin_juggernog", "sin_quick_revive", "sin_speed_cola", "sin_double_tap", "solo_armas_pared", "sin_goblegums", "solo_goblegums_comunes", "solo_arma_inicial", "sin_comprar_puertas", "solo_cuchillo_r10", "sin_recoger_powerups", "sin_usar_trampas", "sin_pack_a_punch", "sin_revivir"]
+  },
+  {
+    "id": "shangri_la",
+    "name": "Shangri-La",
+    "hasPackAPunch": true,
+    "hasPerks": true,
+    "hasShield": false,
+    "hasEasterEgg": true,
+    "hasMysteryBox": true,
+    "objectiveIds": ["high_round_20", "high_round_30", "high_round_40", "high_round_50", "high_round_100", "all_perks", "easter_egg", "sin_bajas"],
+    "restrictionIds": ["sin_perks", "sin_juggernog", "sin_quick_revive", "sin_speed_cola", "sin_double_tap", "solo_armas_pared", "sin_goblegums", "solo_goblegums_comunes", "solo_arma_inicial", "sin_comprar_puertas", "solo_cuchillo_r10", "sin_recoger_powerups", "sin_usar_trampas", "sin_pack_a_punch", "sin_revivir"]
+  },
+  {
+    "id": "moon",
+    "name": "Moon",
+    "hasPackAPunch": true,
+    "hasPerks": true,
+    "hasShield": false,
+    "hasEasterEgg": true,
+    "hasMysteryBox": true,
+    "objectiveIds": ["high_round_20", "high_round_30", "high_round_40", "high_round_50", "high_round_100", "all_perks", "easter_egg", "sin_bajas"],
+    "restrictionIds": ["sin_perks", "sin_juggernog", "sin_quick_revive", "sin_speed_cola", "sin_double_tap", "solo_armas_pared", "sin_goblegums", "solo_goblegums_comunes", "solo_arma_inicial", "sin_comprar_puertas", "solo_cuchillo_r10", "sin_recoger_powerups", "sin_usar_trampas", "sin_pack_a_punch", "sin_revivir"]
+  },
+  {
+    "id": "origins",
+    "name": "Origins",
+    "hasPackAPunch": true,
+    "hasPerks": true,
+    "hasShield": true,
+    "hasEasterEgg": true,
+    "hasMysteryBox": true,
+    "objectiveIds": ["high_round_20", "high_round_30", "high_round_40", "high_round_50", "high_round_100", "all_perks", "easter_egg", "build_shield", "get_staff", "upgrade_staff", "get_all_staffs", "upgrade_all_staffs", "sin_bajas"],
+    "restrictionIds": ["sin_perks", "sin_juggernog", "sin_quick_revive", "sin_speed_cola", "sin_double_tap", "solo_armas_pared", "sin_goblegums", "solo_goblegums_comunes", "solo_arma_inicial", "sin_comprar_puertas", "solo_cuchillo_r10", "sin_recoger_powerups", "sin_usar_trampas", "sin_pack_a_punch", "sin_revivir"]
+  },
+  {
+    "id": "the_giant",
+    "name": "The Giant",
+    "hasPackAPunch": true,
+    "hasPerks": true,
+    "hasShield": true,
+    "hasEasterEgg": false,
+    "hasMysteryBox": true,
+    "objectiveIds": ["high_round_20", "high_round_30", "high_round_40", "high_round_50", "high_round_100", "all_perks", "build_shield", "sin_bajas"],
+    "restrictionIds": ["sin_perks", "sin_juggernog", "sin_quick_revive", "sin_speed_cola", "sin_double_tap", "solo_armas_pared", "sin_goblegums", "solo_goblegums_comunes", "solo_arma_inicial", "sin_comprar_puertas", "solo_cuchillo_r10", "sin_recoger_powerups", "sin_usar_trampas", "sin_pack_a_punch", "sin_revivir"]
+  },
+  {
+    "id": "der_eisendrache",
+    "name": "Der Eisendrache",
+    "hasPackAPunch": true,
+    "hasPerks": true,
+    "hasShield": true,
+    "hasEasterEgg": true,
+    "hasMysteryBox": true,
+    "objectiveIds": ["high_round_20", "high_round_30", "high_round_40", "high_round_50", "high_round_100", "all_perks", "easter_egg", "build_shield", "upgrade_wonder_weapon", "sin_bajas"],
+    "restrictionIds": ["sin_perks", "sin_juggernog", "sin_quick_revive", "sin_speed_cola", "sin_double_tap", "solo_armas_pared", "sin_goblegums", "solo_goblegums_comunes", "solo_arma_inicial", "sin_comprar_puertas", "solo_cuchillo_r10", "sin_recoger_powerups", "sin_usar_trampas", "sin_pack_a_punch", "sin_revivir"]
+  },
+  {
+    "id": "zetsubou_no_shima",
+    "name": "Zetsubou No Shima",
+    "hasPackAPunch": true,
+    "hasPerks": true,
+    "hasShield": true,
+    "hasEasterEgg": true,
+    "hasMysteryBox": true,
+    "objectiveIds": ["high_round_20", "high_round_30", "high_round_40", "high_round_50", "high_round_100", "all_perks", "easter_egg", "build_shield", "sin_bajas"],
+    "restrictionIds": ["sin_perks", "sin_juggernog", "sin_quick_revive", "sin_speed_cola", "sin_double_tap", "solo_armas_pared", "sin_goblegums", "solo_goblegums_comunes", "solo_arma_inicial", "sin_comprar_puertas", "solo_cuchillo_r10", "sin_recoger_powerups", "sin_usar_trampas", "sin_pack_a_punch", "sin_revivir"]
+  },
+  {
+    "id": "gorod_krovi",
+    "name": "Gorod Krovi",
+    "hasPackAPunch": true,
+    "hasPerks": true,
+    "hasShield": true,
+    "hasEasterEgg": true,
+    "hasMysteryBox": true,
+    "objectiveIds": ["high_round_20", "high_round_30", "high_round_40", "high_round_50", "high_round_100", "all_perks", "easter_egg", "build_shield", "sin_bajas"],
+    "restrictionIds": ["sin_perks", "sin_juggernog", "sin_quick_revive", "sin_speed_cola", "sin_double_tap", "solo_armas_pared", "sin_goblegums", "solo_goblegums_comunes", "solo_arma_inicial", "sin_comprar_puertas", "solo_cuchillo_r10", "sin_recoger_powerups", "sin_usar_trampas", "sin_pack_a_punch", "sin_revivir"]
+  },
+  {
+    "id": "shadows_of_evil",
+    "name": "Shadows of Evil",
+    "hasPackAPunch": true,
+    "hasPerks": true,
+    "hasShield": false,
+    "hasEasterEgg": true,
+    "hasMysteryBox": true,
+    "objectiveIds": ["high_round_20", "high_round_30", "high_round_40", "high_round_50", "high_round_100", "all_perks", "easter_egg", "completar_rituales", "sin_bajas"],
+    "restrictionIds": ["sin_perks", "sin_juggernog", "sin_quick_revive", "sin_speed_cola", "sin_double_tap", "solo_armas_pared", "sin_goblegums", "solo_goblegums_comunes", "solo_arma_inicial", "sin_comprar_puertas", "solo_cuchillo_r10", "sin_recoger_powerups", "sin_usar_trampas", "sin_pack_a_punch", "sin_revivir"]
+  },
+  {
+    "id": "revelations",
+    "name": "Revelations",
+    "hasPackAPunch": true,
+    "hasPerks": true,
+    "hasShield": false,
+    "hasEasterEgg": true,
+    "hasMysteryBox": true,
+    "objectiveIds": ["high_round_20", "high_round_30", "high_round_40", "high_round_50", "high_round_100", "all_perks", "easter_egg", "sin_bajas"],
+    "restrictionIds": ["sin_perks", "sin_juggernog", "sin_quick_revive", "sin_speed_cola", "sin_double_tap", "solo_armas_pared", "sin_goblegums", "solo_goblegums_comunes", "solo_arma_inicial", "sin_comprar_puertas", "solo_cuchillo_r10", "sin_recoger_powerups", "sin_usar_trampas", "sin_pack_a_punch", "sin_revivir"]
+  }
+]
